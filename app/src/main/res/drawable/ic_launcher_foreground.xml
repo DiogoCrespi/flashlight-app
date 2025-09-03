@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center">
+        <bitmap
+            android:src="@mipmap/lan1024"
+            android:gravity="center"
+            android:width="300000000dp"
+            android:height="300000000dp" />
+    </item>
+</layer-list>
